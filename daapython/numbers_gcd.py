@@ -26,6 +26,7 @@ gcd_number = gcd(8,88)
 print(f"gcd of two numbers 8 and 88 is : {gcd_number}") 
 
 
+#Now we will optimize the overall code by first removing the list form it: 
 
 
 
